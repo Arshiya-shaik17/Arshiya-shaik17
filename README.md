@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there 👋 I'm Arshiya Shaik!
 
-<!--
-**Arshiya-shaik17/Arshiya-shaik17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate student exploring the world of software development. I love working with **Java** and **Python** to build creative solutions and sharpen my skills.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Java
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-arshiyashaik-blue?logo=linkedin)](https://www.linkedin.com/in/arshiyashaik/)
+
+---
+
+> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+
+Thanks for visiting my GitHub profile!
